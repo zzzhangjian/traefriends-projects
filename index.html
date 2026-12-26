@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="TRAE Friends 历届活动有趣项目图鉴：169 个项目卡片，支持分类筛选、关键词搜索，覆盖公益、游戏、校园、工具、地域文化与硬件跨端。">
+  <meta name="description" content="TRAE Friends 历届活动有趣项目图鉴：199 个项目卡片，支持分类筛选、关键词搜索，覆盖公益、游戏、校园、工具、地域文化与硬件跨端。">
   <meta name="theme-color" content="#17130F">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E4502B'/%3E%3Cpath d='M18 17h28v8H18z' fill='%23fff'/%3E%3Cpath d='M28 25h8v23h-8z' fill='%23fff'/%3E%3C/svg%3E">
   <title>TRAE Friends 历届活动有趣项目图鉴</title>
@@ -466,6 +466,8 @@
     .tl-item h3 { margin: 8px 0 6px; font-family: var(--font-display); font-size: 1.2rem; }
     .tl-stat { margin: 0 0 10px; font-size: 12px; color: var(--muted); }
     .tl-item p:last-child { margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted); }
+    .tl-item a { color: var(--accent-ink); font-family: var(--font-mono); font-size: 11px; text-decoration: none; margin-left: 2px; }
+    .tl-item a:hover { text-decoration: underline; }
 
     /* ===== Insights ===== */
     .insights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
@@ -603,9 +605,9 @@
       <h1>历届活动里，<br><span class="hl">那些有趣的项目</span></h1>
       <p class="lede">从 3 小时黑客松的脑洞 Demo，到 1.4 万件作品里杀出的决赛项目——这是一份可筛选的 TRAE Friends 有趣项目图鉴。</p>
       <div class="stats" aria-label="数据概览">
-        <div class="stat"><span class="stat-num" id="statTotal">169</span><span class="stat-label">个项目卡片</span></div>
+        <div class="stat"><span class="stat-num" id="statTotal">199</span><span class="stat-label">个项目卡片</span></div>
         <div class="stat"><span class="stat-num">6</span><span class="stat-label">大分类</span></div>
-        <div class="stat"><span class="stat-num" id="statCities">53</span><span class="stat-label">座城市</span></div>
+        <div class="stat"><span class="stat-num" id="statCities">56</span><span class="stat-label">座城市</span></div>
         <div class="stat"><span class="stat-num">4,690</span><span class="stat-label">Demo Wall 收录作品</span></div>
       </div>
     </div>
@@ -640,7 +642,7 @@
         </div>
         <div class="chips" id="catChips" role="group" aria-label="分类筛选"></div>
         <div class="filter-meta">
-          <span class="result-count" id="resultCount" aria-live="polite">显示 169 / 169 个项目</span>
+          <span class="result-count" id="resultCount" aria-live="polite">显示 199 / 199 个项目</span>
           <span class="meta-actions">
             <button class="ghost-btn" id="resetFilters" type="button" hidden>重置筛选</button>
             <button class="ghost-btn" id="copyLink" type="button">复制筛选链接</button>
@@ -667,8 +669,8 @@
       <div class="wrap">
         <div class="section-head">
           <span class="section-index">02 / 活动地图</span>
-          <h2>从 5 城到 51 场，再到 1.4 万件作品</h2>
-          <p>TRAE Friends 由 TRAE Fellow 发起，面向本地开发者与 AI 爱好者。活动形式包括 Meetup、Workshop、Hackathon、Demo Day 与 Family Day，几乎每场都保留现场限时创作环节。</p>
+          <h2>从 5 城起步，到 56 城同一天写代码</h2>
+          <p>TRAE Friends 由 TRAE Fellow 发起，面向本地开发者与 AI 爱好者；TRAE on Campus 把同一套限时创作带进高校。形式包括 Meetup、Workshop、Hackathon、Demo Day 与 Family Day，几乎每场都保留现场限时创作环节。</p>
         </div>
         <div class="timeline">
           <article class="tl-item">
@@ -699,13 +701,31 @@
             <div class="tl-date">2026.03</div>
             <h3>42 城 Demo 共创</h3>
             <p class="tl-stat">3000+ 开发者 · 当时 Demo Wall 收录 1016 个作品</p>
-            <p>各城评选「城市推荐奖」与「最佳人气奖」。皇帝决策系统、还敢吃吗？、冰箱盲盒大厨、梦蝶钢琴等名字开始刷屏。</p>
+            <p>各城评选「城市推荐奖」与「最佳人气奖」。皇帝决策系统、还敢吃吗？、冰箱盲盒大厨、梦幻钢琴等名字开始刷屏；廊坊站与市图书馆「阅积分」专场联动，分设方舟 / 深海双计划。<a href="#cite-28">[28]</a></p>
           </article>
           <article class="tl-item">
             <div class="tl-date">2026.08</div>
             <h3>创造力大赛总决赛</h3>
             <p class="tl-stat">3.7 万人报名 · 1.4 万件作品 · 21 组决赛</p>
             <p>词元开物、动作帧、开源太空分获冠亚季军；听到鸟、动动脖子、空气指挥家、拍拍画等作品让「非科班创造者」成为主角。</p>
+          </article>
+          <article class="tl-item">
+            <div class="tl-date">2026.05–06</div>
+            <h3>高校 46 场</h3>
+            <p class="tl-stat">近 50 所高校 · 7000+ 学生 <a href="#cite-22">[22]</a></p>
+            <p>TRAE on Campus 走进清华、复旦、浙大、南开、天津大学等高校，湖南农大、天津大学等场次以 Hackathon 形式开赛；山财大校园黑客松 16 个作品路演 <a href="#cite-27">[27]</a>，甘肃政法大学 6 月 60 人现场实战 <a href="#cite-25">[25]</a>。</p>
+          </article>
+          <article class="tl-item">
+            <div class="tl-date">2026.10</div>
+            <h3>56 城「代码盲盒」</h3>
+            <p class="tl-stat">1024 程序员节 · 90 分钟限时挑战 <a href="#cite-26">[26]</a></p>
+            <p>全国 56 城 TRAE Friends 同步开启 1024 代码盲盒，现场抽题限时创作：泰安站以「To The Real AI Engineer」为题 <a href="#cite-21">[21]</a>，武汉专场落地光谷模态空间。</p>
+          </article>
+          <article class="tl-item">
+            <div class="tl-date">2026.11–12</div>
+            <h3>校园黑客松接力</h3>
+            <p class="tl-stat">曲阜师大 68 队 · 华中农大双赛道</p>
+            <p>曲阜师范大学 200 名学生组成 68 支队伍，围绕乐学智教、运河儒风、智造轻助手三大赛道限时开发 <a href="#cite-24">[24]</a>；华中农业大学设科研学习、校园生活双赛道，「骄傲与灵魂」队的插件化 Agent 平台获一等奖 <a href="#cite-23">[23]</a>。</p>
           </article>
         </div>
       </div>
@@ -716,7 +736,7 @@
         <div class="section-head">
           <span class="section-index">03 / 共性洞察</span>
           <h2>有趣的项目，长得很像</h2>
-          <p>把 169 张卡片摊开看，会发现「有趣」并不是运气，而是一些可复用的选题与表达方式。</p>
+          <p>把 199 张卡片摊开看，会发现「有趣」并不是运气，而是一些可复用的选题与表达方式。</p>
         </div>
         <div class="insights">
           <article class="insight">
@@ -791,7 +811,8 @@
         </div>
         <div class="note">
           <p><strong>收录口径：</strong>城市活动现场多为 1–3 小时限时创作，官方月度回顾通常只披露「城市推荐奖 / 最佳人气奖」作品名；部分作品名未附更多细节，卡片上以「仅作品名」标注，简介仅根据名称做方向性描述，不代表完整功能。</p>
-          <p style="margin-top: 8px;"><strong>Demo Wall 补充：</strong>2026-12-26 通过 traedemos.com 公开接口检索全站 4,690 件作品，按官方荣誉「社区精选（16）／城市人气（51）／城市推荐（51）」以及点赞数补充收录 59 件：其中 34 件为荣誉作品（含社区精选 7 件），25 件为未获荣誉但点赞靠前的作品，以「Demo Wall 高赞」标注。点赞与浏览量为当日快照；与官方回顾重复的作品只保留一条并沿用原有出处，未重复收录。</p>
+          <p style="margin-top: 8px;"><strong>Demo Wall 补充：</strong>2026-12-26 通过 traedemos.com 公开接口检索全站 4,690 件作品，分两轮补充收录 85 件：34 件荣誉作品（社区精选 7 件、城市推荐／城市人气 27 件）、25 件高赞作品（标注「Demo Wall 高赞」）、26 件来自 TRAE on Campus 校园黑客松（15）、创造力大赛嘉年华（5）与 1024 代码盲盒（6）的活动作品。点赞与浏览量为当日快照；与既有条目重复的作品只保留一条。</p>
+          <p style="margin-top: 8px;"><strong>校园黑客松：</strong>2026.11–12 华中农业大学（科研学习／校园生活双赛道）4 件路演作品来自校方报道，未在 Demo Wall 提交，以报道原文为出处；场次、人数、赛道等活动层面信息只写在「02 活动地图」，并链接对应来源。</p>
           <p style="margin-top: 8px;"><strong>数据来源：</strong>活动月度回顾（2025.09–2026.03）、2026 TRAE AI 创造力大赛总决赛报道、Demo Wall（traedemos.com）、社区作品帖与参与者复盘。每张卡片右下角的 [编号] 可跳转到页尾来源列表。</p>
           <p style="margin-top: 8px;"><strong>检索日期：</strong>2026-12-26。若后续官方补充作品详情，欢迎据此更新 <code>assets/data.js</code>。</p>
         </div>
@@ -824,6 +845,13 @@
         <li id="cite-19"><span class="src-title">TRAE 作品展示墙｜Build 成果秀</span><a class="src-url" href="https://forum.trae.cn/t/topic/2001" target="_blank" rel="noopener">https://forum.trae.cn/t/topic/2001</a></li>
         <li id="cite-20"><span class="src-title">TRAE Demo Wall</span><a class="src-url" href="https://traedemos.com/zh-CN" target="_blank" rel="noopener">https://traedemos.com/zh-CN</a></li>
         <li id="cite-21"><span class="src-title">1024程序员节AI编程专场 TRAE Friends 泰安站</span><a class="src-url" href="https://www.tsvc.edu.cn/xxgcx1/info/1042/4776.htm" target="_blank" rel="noopener">https://www.tsvc.edu.cn/xxgcx1/info/1042/4776.htm</a></li>
+        <li id="cite-22"><span class="src-title">TRAE on Campus｜46场，全国高校活动精彩回顾</span><a class="src-url" href="https://developer.volcengine.com/articles/7636956444543680539" target="_blank" rel="noopener">https://developer.volcengine.com/articles/7636956444543680539</a></li>
+        <li id="cite-23"><span class="src-title">TRAE on Campus@华中农业大学 AI Coding Hackathon顺利举办</span><a class="src-url" href="http://news.hzau.edu.cn/info/1009/94928.htm" target="_blank" rel="noopener">http://news.hzau.edu.cn/info/1009/94928.htm</a></li>
+        <li id="cite-24"><span class="src-title">智启未来，代码交锋——曲阜师范大学TRAE AI校园黑客松比赛圆满落幕</span><a class="src-url" href="https://cyber.qfnu.edu.cn/info/1051/3211.htm" target="_blank" rel="noopener">https://cyber.qfnu.edu.cn/info/1051/3211.htm</a></li>
+        <li id="cite-25"><span class="src-title">TRAE on Campus AI Coding Hackathon 活动圆满举行（甘肃政法大学）</span><a class="src-url" href="https://way.gsupl.edu.cn/info/1016/4196.htm" target="_blank" rel="noopener">https://way.gsupl.edu.cn/info/1016/4196.htm</a></li>
+        <li id="cite-26"><span class="src-title">致 AI 时代的开发者：TRAE 1024 程序员节（56 城「代码盲盒」）</span><a class="src-url" href="https://www.sina.cn/news/detail/5355784701480995.html" target="_blank" rel="noopener">https://www.sina.cn/news/detail/5355784701480995.html</a></li>
+        <li id="cite-27"><span class="src-title">在二线城市做AI社群：山财大 TRAE Campus 黑客松</span><a class="src-url" href="https://juejin.cn/post/7638812614128435219" target="_blank" rel="noopener">https://juejin.cn/post/7638812614128435219</a></li>
+        <li id="cite-28"><span class="src-title">书海遇AI | TRAE Friends×廊坊市图书馆“阅积分”专场回顾</span><a class="src-url" href="https://m.lfculture.cn/sys-nd/17173.html" target="_blank" rel="noopener">https://m.lfculture.cn/sys-nd/17173.html</a></li>
       </ol>
     </div>
     <div class="footer-meta">TRAE Friends 历届活动有趣项目图鉴 · 数据检索于 2026-12-26 · 非官方社区整理</div>
